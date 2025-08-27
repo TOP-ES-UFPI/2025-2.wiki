@@ -6,7 +6,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 # Times de Desenvolvimento. 
 
-## EQUIPE 1 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 1 - (https://github.com/TOP-ES-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
@@ -16,7 +16,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 2 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 2 - (https://github.com/TOP-ES-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
@@ -27,7 +27,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 
 
-## EQUIPE 3 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 3 - (https://github.com/TOP-ES-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
@@ -37,7 +37,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 4 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 4 - (https://github.com/TOP-ES-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
@@ -47,7 +47,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 5 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 5 - (https://github.com/TOP-ES-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
@@ -57,7 +57,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 6 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 6 - (https://github.com/TOP-ES-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
@@ -67,7 +67,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 7 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 7 - (https://github.com/TOP-ES-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
@@ -77,7 +77,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 * NOME COMPLETO - [GITHUB_USERNAME](https://github.com/GITHUB_USERNAME)
 
 
-## EQUIPE 8 - (https://github.com/ES2-UFPI/XXXXXX)
+## EQUIPE 8 - (https://github.com/TOP-ES-UFPI/XXXXXX)
 #### Nome da equipe: XXXXXX
 #### Líder: XXXXXX - [XXX_GitHub_User_XXXXX](https://github.com/XXXX)
 #### Membros:
